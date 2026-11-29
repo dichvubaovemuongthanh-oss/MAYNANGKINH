@@ -1,0 +1,14 @@
+{
+  "name": "chatbot-messenger-may-nang-kinh",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Chatbot Messenger chăm sóc khách cho Fanpage Máy Nâng Kính Hà Thành",
+  "scripts": {
+    "chat-thu": "node scripts/chat-thu.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0"
+  }
+}
